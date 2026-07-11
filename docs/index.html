@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>skill-roi — Skill Demand Rankings</title>
+  <meta name="description" content="Type a target position and see the skills the job market actually asks for, ranked from real postings.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>skill-roi</h1>
+    <p class="tagline">Type a target position — see the skills the market actually asks for, ranked from real job postings.</p>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="e.g. data engineer, frontend developer…"
+             autocomplete="off" spellcheck="false" aria-label="Search a role">
+      <ul id="suggestions" hidden></ul>
+    </div>
+    <div id="popular" class="popular"></div>
+  </header>
+
+  <main id="result" hidden>
+    <div class="role-head">
+      <h2 id="role-title"></h2>
+      <p id="role-stats" class="muted"></p>
+    </div>
+    <ol id="skill-list" class="skill-list"></ol>
+  </main>
+
+  <p id="status" class="status" hidden></p>
+
+  <footer>
+    <p id="meta" class="muted"></p>
+    <p class="muted">Built from legal job APIs · alias matching against a curated skill taxonomy · refreshed weekly</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

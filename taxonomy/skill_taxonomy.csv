@@ -1,0 +1,349 @@
+skill_name,category,aliases
+Python,programming_language,python3|python 3
+SQL,programming_language,structured query language
+Java,programming_language,
+JavaScript,programming_language,js|ecmascript|es6
+TypeScript,programming_language,ts
+C,programming_language,c programming|c language
+C++,programming_language,cpp|c plus plus
+C#,programming_language,csharp|c sharp
+Go,programming_language,golang
+Rust,programming_language,
+Ruby,programming_language,
+PHP,programming_language,
+Swift,programming_language,
+Kotlin,programming_language,
+Scala,programming_language,
+R,programming_language,r programming|r language
+MATLAB,programming_language,
+Perl,programming_language,
+Bash,programming_language,shell scripting|bash scripting|shell script
+PowerShell,programming_language,
+Dart,programming_language,
+Objective-C,programming_language,objective c|objc
+Groovy,programming_language,
+Lua,programming_language,
+Haskell,programming_language,
+Elixir,programming_language,
+Clojure,programming_language,
+Julia,programming_language,
+VBA,programming_language,visual basic for applications|visual basic
+Solidity,programming_language,
+COBOL,programming_language,
+Fortran,programming_language,
+React,frontend,react.js|reactjs
+Angular,frontend,angularjs|angular.js
+Vue.js,frontend,vue|vuejs
+Svelte,frontend,sveltekit
+Next.js,frontend,nextjs
+Nuxt.js,frontend,nuxt|nuxtjs
+HTML,frontend,html5
+CSS,frontend,css3
+Sass,frontend,scss
+Tailwind CSS,frontend,tailwind|tailwindcss
+Bootstrap,frontend,
+jQuery,frontend,
+Redux,frontend,
+Webpack,frontend,
+Vite,frontend,
+Material UI,frontend,mui|material-ui
+Gatsby,frontend,
+Remix,frontend,
+Astro,frontend,
+Three.js,frontend,threejs
+D3.js,frontend,d3
+WebGL,frontend,
+Storybook,frontend,
+Responsive Design,frontend,responsive web design|mobile-first design
+Web Accessibility,frontend,wcag|a11y|accessibility
+Node.js,backend,nodejs|node
+Express.js,backend,express|expressjs
+Django,backend,
+Flask,backend,
+FastAPI,backend,fast api
+Spring Boot,backend,spring framework|springboot
+ASP.NET,backend,asp.net core|aspnet
+.NET,backend,dotnet|.net core|.net framework
+Ruby on Rails,backend,rails|ror
+Laravel,backend,
+Symfony,backend,
+NestJS,backend,nest.js
+GraphQL,backend,
+REST API,backend,rest|restful|restful api|rest apis
+gRPC,backend,
+WebSockets,backend,websocket
+Microservices,backend,microservice architecture|micro-services
+Hibernate,backend,
+Celery,backend,
+RabbitMQ,backend,
+API Design,backend,api development|api integration
+Serverless,backend,serverless architecture|faas
+React Native,mobile,
+Flutter,mobile,
+Android Development,mobile,android|android sdk
+iOS Development,mobile,ios|ios sdk
+SwiftUI,mobile,swift ui
+Jetpack Compose,mobile,
+Xamarin,mobile,
+Ionic,mobile,
+PostgreSQL,database,postgres|postgre sql
+MySQL,database,
+SQL Server,database,microsoft sql server|mssql|t-sql|tsql
+Oracle Database,database,oracle|oracle db|pl/sql|plsql
+SQLite,database,
+MongoDB,database,mongo
+Redis,database,
+Cassandra,database,apache cassandra
+DynamoDB,database,amazon dynamodb
+Elasticsearch,database,elastic search|opensearch
+Neo4j,database,
+MariaDB,database,
+Firebase,database,firestore
+InfluxDB,database,
+Memcached,database,
+Database Design,database,database modeling|schema design
+Query Optimization,database,sql tuning|query tuning|performance tuning
+Apache Spark,data_engineering,spark|pyspark
+Hadoop,data_engineering,apache hadoop|hdfs|mapreduce
+Apache Kafka,data_engineering,kafka
+Apache Airflow,data_engineering,airflow
+dbt,data_engineering,data build tool
+Snowflake,data_engineering,
+BigQuery,data_engineering,google bigquery
+Redshift,data_engineering,amazon redshift
+Databricks,data_engineering,
+Apache Hive,data_engineering,hive
+Apache Flink,data_engineering,flink
+ETL,data_engineering,elt|etl/elt|etl pipelines|data pipelines
+Data Warehousing,data_engineering,data warehouse
+Data Modeling,data_engineering,dimensional modeling|star schema
+Delta Lake,data_engineering,
+Trino,data_engineering,presto|prestodb
+Dagster,data_engineering,
+Prefect,data_engineering,
+AWS Glue,data_engineering,glue
+Amazon Kinesis,data_engineering,kinesis
+Apache NiFi,data_engineering,nifi
+Apache Iceberg,data_engineering,iceberg
+Data Lake,data_engineering,data lakehouse|lakehouse
+Apache Beam,data_engineering,
+Fivetran,data_engineering,
+Talend,data_engineering,
+Informatica,data_engineering,
+SSIS,data_engineering,sql server integration services
+Data Quality,data_engineering,data validation|great expectations
+Data Governance,data_engineering,data lineage|data catalog
+Streaming Data,data_engineering,stream processing|real-time data
+Machine Learning,ml_ai,ml
+Deep Learning,ml_ai,neural networks|neural network
+TensorFlow,ml_ai,tf
+PyTorch,ml_ai,torch
+Keras,ml_ai,
+Scikit-learn,ml_ai,sklearn|scikit learn
+Natural Language Processing,ml_ai,nlp|text mining
+Computer Vision,ml_ai,image processing
+XGBoost,ml_ai,gradient boosting
+LightGBM,ml_ai,
+Hugging Face,ml_ai,huggingface|transformers
+Large Language Models,ml_ai,llm|llms
+LangChain,ml_ai,
+OpenCV,ml_ai,
+MLflow,ml_ai,
+Kubeflow,ml_ai,
+Reinforcement Learning,ml_ai,rl
+Generative AI,ml_ai,genai|gen ai
+Prompt Engineering,ml_ai,
+Retrieval-Augmented Generation,ml_ai,rag
+Vector Databases,ml_ai,vector database|pinecone|pgvector|faiss
+MLOps,ml_ai,ml ops|model deployment|model serving
+ONNX,ml_ai,
+spaCy,ml_ai,
+NLTK,ml_ai,
+Recommendation Systems,ml_ai,recommender systems|recommendation engine
+Time Series Forecasting,ml_ai,time series analysis|forecasting|arima|prophet
+Feature Engineering,ml_ai,
+Model Evaluation,ml_ai,model validation|cross-validation
+Pandas,analytics,
+NumPy,analytics,numpy arrays
+SciPy,analytics,
+Polars,analytics,
+Matplotlib,analytics,
+Seaborn,analytics,
+Plotly,analytics,
+Jupyter,analytics,jupyter notebook|jupyter notebooks|ipython
+Microsoft Excel,analytics,excel|pivot tables|vlookup
+Statistics,analytics,statistical analysis|statistical modeling|hypothesis testing
+A/B Testing,analytics,ab testing|experimentation|split testing
+Data Analysis,analytics,data analytics
+Data Visualization,analytics,dataviz|data viz
+Google Analytics,analytics,ga4
+SAS,analytics,
+SPSS,analytics,
+Stata,analytics,
+Tableau,bi_tools,
+Power BI,bi_tools,powerbi|power-bi|dax
+Looker,bi_tools,lookml
+Qlik,bi_tools,qlikview|qlik sense
+Metabase,bi_tools,
+Apache Superset,bi_tools,superset
+Looker Studio,bi_tools,google data studio|data studio
+MicroStrategy,bi_tools,
+SSRS,bi_tools,sql server reporting services
+AWS,cloud,amazon web services
+Microsoft Azure,cloud,azure
+Google Cloud Platform,cloud,gcp|google cloud
+Amazon EC2,cloud,ec2
+Amazon S3,cloud,s3
+AWS Lambda,cloud,lambda functions
+IAM,cloud,identity and access management
+CloudFormation,cloud,aws cloudformation
+Cloud Computing,cloud,cloud infrastructure|cloud services|cloud platforms
+Cloud Architecture,cloud,solution architecture|cloud solutions architect
+OpenStack,cloud,
+Heroku,cloud,
+Vercel,cloud,
+Netlify,cloud,
+Cloudflare,cloud,
+Cloud Cost Optimization,cloud,finops|cost optimization
+Docker,devops,docker compose|containerization|containers
+Kubernetes,devops,k8s|kube|kubectl
+Terraform,devops,
+Ansible,devops,
+Jenkins,devops,
+GitHub Actions,devops,github workflows
+GitLab CI,devops,gitlab ci/cd|gitlab pipelines
+CircleCI,devops,circle ci
+CI/CD,devops,continuous integration|continuous delivery|continuous deployment|cicd
+Helm,devops,helm charts
+Argo CD,devops,argocd
+Prometheus,devops,
+Grafana,devops,
+Datadog,devops,
+New Relic,devops,
+Splunk,devops,
+ELK Stack,devops,logstash|kibana|elastic stack
+Nginx,devops,
+Apache HTTP Server,devops,apache web server|httpd
+Linux,devops,linux administration|ubuntu|centos|rhel|red hat
+Chef,devops,
+Puppet,devops,
+Istio,devops,service mesh
+Site Reliability Engineering,devops,sre
+Infrastructure as Code,devops,iac
+Observability,devops,monitoring|logging|tracing|telemetry
+Sentry,devops,
+Git,tools,version control|source control
+GitHub,tools,
+GitLab,tools,
+Bitbucket,tools,
+Jira,tools,
+Confluence,tools,
+Unit Testing,testing,unit tests
+Selenium,testing,selenium webdriver
+Cypress,testing,
+Playwright,testing,
+Jest,testing,
+Mocha,testing,
+Pytest,testing,py.test
+JUnit,testing,junit5
+TestNG,testing,
+Postman,testing,
+Test Automation,testing,automated testing|qa automation|automation testing
+Test-Driven Development,testing,tdd
+Load Testing,testing,performance testing|stress testing
+JMeter,testing,apache jmeter
+Appium,testing,
+Cucumber,testing,bdd|gherkin
+Quality Assurance,testing,qa|software testing|manual testing
+Cybersecurity,security,information security|infosec|it security
+Penetration Testing,security,pentesting|pen testing|ethical hacking
+OWASP,security,owasp top 10
+Encryption,security,cryptography|tls|ssl
+OAuth,security,oauth2|oauth 2.0|openid connect|oidc
+JWT,security,json web token|json web tokens
+Single Sign-On,security,sso|saml
+SIEM,security,security information and event management
+Network Security,security,
+Application Security,security,appsec|secure coding
+Vulnerability Assessment,security,vulnerability management|vulnerability scanning
+Burp Suite,security,
+Wireshark,security,
+Nmap,security,
+Kali Linux,security,
+Security Operations,security,soc|incident response|threat hunting
+Zero Trust,security,zero trust architecture
+ISO 27001,security,iso27001
+SOC 2,security,soc2
+GDPR,security,data privacy|data protection
+PCI DSS,security,pci compliance
+TCP/IP,networking,tcp ip|networking protocols
+DNS,networking,domain name system
+HTTP,networking,https|http/2
+Load Balancing,networking,load balancer|load balancers
+VPN,networking,virtual private network
+Firewalls,networking,firewall|firewall management
+Windows Server,networking,windows administration
+Active Directory,networking,azure ad|entra id
+VMware,networking,vsphere|esxi
+Virtualization,networking,hypervisor|hyper-v|kvm
+Network Administration,networking,network engineering|routing and switching
+Cisco,networking,ccna|ccnp|cisco ios
+Agile,methodology,agile methodologies|agile development
+Scrum,methodology,scrum master
+Kanban,methodology,
+SAFe,methodology,scaled agile
+Lean,methodology,lean methodology
+Six Sigma,methodology,
+ITIL,methodology,itil v4
+Project Management,methodology,pmp|project planning|project delivery
+Product Management,methodology,product owner|product strategy|roadmapping
+Business Analysis,methodology,requirements gathering|requirements analysis
+Stakeholder Management,methodology,stakeholder engagement
+OKRs,methodology,objectives and key results
+Design Thinking,methodology,
+Change Management,methodology,
+Risk Management,methodology,risk assessment
+UI/UX Design,design,ux design|ui design|user experience|user interface design|ux/ui
+Figma,design,
+Sketch,design,
+Adobe XD,design,
+Adobe Photoshop,design,photoshop
+Adobe Illustrator,design,illustrator
+Wireframing,design,wireframes
+Prototyping,design,prototypes|rapid prototyping
+User Research,design,usability testing|user interviews
+Design Systems,design,design system
+Interaction Design,design,ixd
+Communication,soft_skill,communication skills|verbal communication|written communication
+Leadership,soft_skill,team leadership|people management
+Teamwork,soft_skill,team player|cross-functional collaboration
+Problem Solving,soft_skill,problem-solving|troubleshooting
+Critical Thinking,soft_skill,analytical thinking
+Time Management,soft_skill,prioritization
+Presentation Skills,soft_skill,public speaking|presentations
+Negotiation,soft_skill,
+Mentoring,soft_skill,coaching|mentorship
+Collaboration,soft_skill,collaborative
+Adaptability,soft_skill,flexibility
+Attention to Detail,soft_skill,detail-oriented|detail oriented
+Analytical Skills,soft_skill,analytical mindset
+Customer Service,soft_skill,customer support|client facing
+Strategic Thinking,soft_skill,strategic planning
+Salesforce,business,salesforce crm|apex|sfdc
+SAP,business,sap erp|s/4hana
+ERP,business,enterprise resource planning
+CRM,business,customer relationship management
+Digital Marketing,business,online marketing
+SEO,business,search engine optimization
+SEM,business,search engine marketing|paid search|ppc
+Content Marketing,business,content strategy|content creation
+Email Marketing,business,
+Social Media Marketing,business,social media management
+HubSpot,business,
+Google Ads,business,adwords|google adwords
+Shopify,business,
+WordPress,business,
+Financial Analysis,business,financial modeling|financial reporting
+Data Entry,business,
+Microsoft Office,business,ms office|office 365|microsoft 365
+Power Automate,business,power platform|powerapps|power apps

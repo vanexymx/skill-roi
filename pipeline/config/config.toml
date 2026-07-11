@@ -1,0 +1,54 @@
+# Pipeline configuration — LOCAL environment (committed default).
+#
+#   python -m pipeline.run_pipeline               # uses this file
+#   python -m pipeline.run_pipeline --env sandbox # merges config.sandbox.toml
+#   python -m pipeline.run_pipeline --env prod    # merges config.prod.toml
+#
+# Local runs fully offline — no database needed. Cleaned jobs, skill pairs,
+# and the summary are written as CSVs under processed_dir.
+#
+# Other environments live in gitignored siblings of this file
+# (config.sandbox.toml, config.prod.toml). They only need to override what
+# differs — typically `sink` and [database]. Keep real credentials in those
+# gitignored files or in the DATABASE_URL env var, never in this one.
+
+sink = "local"          # "local" = CSV files under processed_dir
+                        # "postgres" = load into the database (sandbox/prod)
+
+raw_dir = "data/raw"            # raw API payloads: <raw_dir>/<source>/<date>/
+processed_dir = "data/processed"  # local-sink output: <processed_dir>/<date>/*.csv
+
+# Alias source for skill extraction when running without a database.
+# (The postgres sink reads the same taxonomy from the skill_aliases table.)
+taxonomy_csv = "taxonomy/skill_taxonomy.csv"
+
+# Weekly source set. kaggle_linkedin is the one-off historical bootstrap —
+# run it explicitly: python -m pipeline.run_pipeline --sources kaggle_linkedin
+sources = ["remotive", "arbeitnow", "adzuna"]
+
+[collect]
+# Generic recency window applied to every source: drop postings older than
+# this many days (0 = keep everything). Sources with a native API filter
+# (adzuna) also push it down to the API; the rest filter after parsing.
+max_days_old = 30
+
+[collect.remotive]
+# Remotive returns all currently-listed jobs in one call; 0 = no cap.
+limit = 0
+
+[collect.arbeitnow]
+# 100 jobs per page, newest first.
+max_pages = 10
+
+[collect.adzuna]
+# Requires ADZUNA_APP_ID / ADZUNA_APP_KEY env vars; skips itself otherwise.
+max_pages = 20
+country = "us"
+
+[collect.kaggle_linkedin]
+# Historical bootstrap: 2023-24 dataset, so the recency filter must be off.
+max_days_old = 0
+
+[aggregate]
+# Only summarize titles with at least this many postings.
+min_jobs_per_title = 2

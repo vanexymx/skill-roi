@@ -1,0 +1,22 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Pipeline environment configs (config.toml = local, committed; the rest hold credentials)
+pipeline/config/config.*.toml
+
+# Data artifacts (recreated by pipeline runs).
+# Root data/ only — docs/data/ is the published site data and IS committed.
+/data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

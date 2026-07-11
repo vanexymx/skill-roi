@@ -1,0 +1,63 @@
+skill_name,platform,course_name,url,is_free
+Python,coursera,Python for Everybody (University of Michigan),https://www.coursera.org/specializations/python,true
+Python,freecodecamp,Scientific Computing with Python,https://www.freecodecamp.org/learn/scientific-computing-with-python/,true
+Python,docs,Official Python Tutorial,https://docs.python.org/3/tutorial/,true
+SQL,khanacademy,Intro to SQL: Querying and managing data,https://www.khanacademy.org/computing/computer-programming/sql,true
+SQL,mode,Mode SQL Tutorial,https://mode.com/sql-tutorial/,true
+SQL,coursera,SQL for Data Science (UC Davis),https://www.coursera.org/learn/sql-for-data-science,true
+JavaScript,freecodecamp,JavaScript Algorithms and Data Structures,https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/,true
+JavaScript,mdn,MDN JavaScript Guide,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide,true
+TypeScript,docs,TypeScript Handbook,https://www.typescriptlang.org/docs/handbook/intro.html,true
+TypeScript,udemy,Understanding TypeScript,https://www.udemy.com/course/understanding-typescript/,false
+Java,coursera,Java Programming and Software Engineering Fundamentals (Duke),https://www.coursera.org/specializations/java-programming,true
+Java,docs,Oracle Java Tutorials,https://docs.oracle.com/javase/tutorial/,true
+C,docs,Learn-C.org Interactive Tutorial,https://www.learn-c.org/,true
+Go,docs,A Tour of Go,https://go.dev/tour/,true
+R,coursera,R Programming (Johns Hopkins),https://www.coursera.org/learn/r-programming,true
+HTML,freecodecamp,Responsive Web Design (HTML & CSS),https://www.freecodecamp.org/learn/2022/responsive-web-design/,true
+HTML,mdn,MDN HTML Basics,https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics,true
+CSS,freecodecamp,Responsive Web Design Certification,https://www.freecodecamp.org/learn/2022/responsive-web-design/,true
+React,docs,Official React Documentation,https://react.dev/learn,true
+React,scrimba,Learn React (Free Course),https://scrimba.com/learn/learnreact,true
+Express.js,docs,Express Getting Started Guide,https://expressjs.com/en/starter/installing.html,true
+REST API,docs,REST API Tutorial,https://restfulapi.net/,true
+Git,docs,Pro Git Book,https://git-scm.com/book/en/v2,true
+Git,udacity,Version Control with Git,https://www.udacity.com/course/version-control-with-git--ud123,true
+Docker,docs,Docker Get Started Guide,https://docs.docker.com/get-started/,true
+Docker,udemy,Docker & Kubernetes: The Practical Guide,https://www.udemy.com/course/docker-kubernetes-the-practical-guide/,false
+CI/CD,docs,GitHub Actions Documentation,https://docs.github.com/en/actions,true
+AWS,aws,AWS Cloud Practitioner Essentials,https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/,true
+AWS,coursera,AWS Fundamentals Specialization,https://www.coursera.org/specializations/aws-fundamentals,true
+Microsoft Azure,microsoft,Azure Fundamentals (AZ-900) Learning Path,https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/,true
+Cloud Computing,coursera,Introduction to Cloud Computing (IBM),https://www.coursera.org/learn/introduction-to-cloud,true
+ETL,docs,dbt Learn Courses,https://learn.getdbt.com/,true
+Apache Spark,docs,Apache Spark Quick Start,https://spark.apache.org/docs/latest/quick-start.html,true
+Apache Airflow,docs,Airflow Tutorial (Official Docs),https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html,true
+Snowflake,snowflake,Snowflake University,https://learn.snowflake.com/,true
+Data Analysis,coursera,Google Data Analytics Professional Certificate,https://www.coursera.org/professional-certificates/google-data-analytics,false
+Data Analysis,kaggle,Kaggle Pandas Course,https://www.kaggle.com/learn/pandas,true
+Statistics,khanacademy,Statistics and Probability,https://www.khanacademy.org/math/statistics-probability,true
+Machine Learning,coursera,Machine Learning Specialization (Andrew Ng),https://www.coursera.org/specializations/machine-learning-introduction,false
+Machine Learning,kaggle,Intro to Machine Learning,https://www.kaggle.com/learn/intro-to-machine-learning,true
+Time Series Forecasting,kaggle,Time Series Course,https://www.kaggle.com/learn/time-series,true
+Microsoft Excel,microsoft,Excel Video Training,https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb,true
+Microsoft Excel,coursera,Excel Skills for Business (Macquarie),https://www.coursera.org/specializations/excel,false
+Microsoft Office,microsoft,Microsoft 365 Training Center,https://support.microsoft.com/en-us/training,true
+Salesforce,salesforce,Salesforce Trailhead,https://trailhead.salesforce.com/,true
+SAP,opensap,openSAP Free Courses,https://open.sap.com/,true
+Project Management,coursera,Google Project Management Certificate,https://www.coursera.org/professional-certificates/google-project-management,false
+Agile,atlassian,Atlassian Agile Coach,https://www.atlassian.com/agile,true
+SAFe,scaledagile,SAFe Learning (Scaled Agile),https://scaledagile.com/safe-courses/,false
+Product Management,coursera,Digital Product Management (Virginia),https://www.coursera.org/learn/uva-darden-digital-product-management,true
+Digital Marketing,google,Google Digital Garage: Fundamentals of Digital Marketing,https://learndigital.withgoogle.com/digitalgarage/course/digital-marketing,true
+UI/UX Design,coursera,Google UX Design Certificate,https://www.coursera.org/professional-certificates/google-ux-design,false
+Cybersecurity,tryhackme,TryHackMe Intro to Cyber Security,https://tryhackme.com/path/outline/introtocyber,true
+Communication,coursera,Improving Communication Skills (Penn),https://www.coursera.org/learn/wharton-communication-skills,true
+Leadership,coursera,Leading People and Teams (Michigan),https://www.coursera.org/specializations/leading-teams,true
+Problem Solving,coursera,Solving Problems with Creative and Critical Thinking (IBM),https://www.coursera.org/learn/problem-solving-skills,true
+Critical Thinking,edx,Critical Thinking & Problem Solving (RIT),https://www.edx.org/learn/critical-thinking-skills/rochester-institute-of-technology-critical-thinking-problem-solving,true
+Customer Service,coursera,Customer Service Fundamentals,https://www.coursera.org/learn/customer-service-fundamentals,true
+Time Management,coursera,"Work Smarter, Not Harder: Time Management",https://www.coursera.org/learn/work-smarter-not-harder,true
+Negotiation,coursera,Successful Negotiation: Essential Strategies (Michigan),https://www.coursera.org/learn/negotiation-skills,true
+Financial Analysis,coursera,Introduction to Finance: The Basics,https://www.coursera.org/learn/finance-basics,true
+Data Entry,alison,Data Entry and Management Skills,https://alison.com/course/data-entry-skills,true
