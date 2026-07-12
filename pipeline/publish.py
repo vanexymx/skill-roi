@@ -7,6 +7,9 @@ writes what the page in docs/ fetches:
     docs/data/roles/<slug>.json   { title, snapshot_date, job_count,
                                     skills: [{ name, category, freq, pct }] }
     docs/data/meta.json           run date, totals, source list
+    docs/data/skills.json         { alias (lowercase): canonical skill name }
+                                  — client-side matching for the gap checker
+    docs/data/courses.json        { skill name: [{ platform, name, url, free }] }
 
     python -m pipeline.publish                  # latest run
     python -m pipeline.publish --date 2026-07-11
@@ -20,6 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import PROJECT_ROOT, load_settings
+from .transform.skill_extractor import load_taxonomy_csv
 
 SITE_DATA_DIR = PROJECT_ROOT / "docs" / "data"
 
@@ -67,6 +71,31 @@ def read_jobs_meta(run_dir: Path) -> dict:
             total += 1
             sources.add(row["source"])
     return {"total_jobs": total, "sources": sorted(sources)}
+
+
+def read_courses(path: Path) -> dict:
+    """courses.csv -> {skill_name: [{platform, name, url, free}]}."""
+    courses = {}
+    with open(path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            courses.setdefault(row["skill_name"], []).append({
+                "platform": row["platform"],
+                "name": row["course_name"],
+                "url": row["url"],
+                "free": row["is_free"].strip().lower() == "true",
+            })
+    return courses
+
+
+def publish_reference(settings, out_dir: Path) -> tuple:
+    """Taxonomy-derived reference data the page loads once per visit."""
+    alias_to_skill, _ = load_taxonomy_csv(settings.taxonomy_csv)
+    (out_dir / "skills.json").write_text(
+        json.dumps(alias_to_skill, ensure_ascii=False), encoding="utf-8")
+    courses = read_courses(settings.courses_csv)
+    (out_dir / "courses.json").write_text(
+        json.dumps(courses, ensure_ascii=False), encoding="utf-8")
+    return len(alias_to_skill), len(courses)
 
 
 def publish(run_dir: Path, out_dir: Path) -> dict:
@@ -127,8 +156,11 @@ def main(argv=None):
 
     out_dir = Path(args.out) if args.out else SITE_DATA_DIR
     meta = publish(run_dir, out_dir)
+    n_aliases, n_course_skills = publish_reference(settings, out_dir)
     print(f"[publish] {meta['role_count']} roles from {meta['total_jobs']} jobs "
           f"({run_dir.name}) -> {out_dir}")
+    print(f"[publish] reference: {n_aliases} aliases, "
+          f"courses for {n_course_skills} skills")
     return 0
 
 

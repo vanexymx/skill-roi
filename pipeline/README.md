@@ -62,7 +62,9 @@ produces `jobs.csv`, `job_skills.csv`, and `career_skill_summary.csv`.
 - `storage.py` — `LocalStore`: the file sink (one CSV per dataset per run
   date under `data/processed/`)
 - `publish.py` — latest run → `docs/data/*.json` (role index + one file
-  per role + meta), which the static site in `docs/` fetches
+  per role + meta), plus taxonomy reference data (alias map for the
+  client-side gap checker, course catalog), all fetched by the site in
+  `docs/`
 - `run_pipeline.py` — single-entry orchestrator
 
 ## Data sources (researched 2026-06-12)

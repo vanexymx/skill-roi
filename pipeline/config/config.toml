@@ -22,6 +22,9 @@ processed_dir = "data/processed"  # local-sink output: <processed_dir>/<date>/*.
 # (The postgres sink reads the same taxonomy from the skill_aliases table.)
 taxonomy_csv = "taxonomy/skill_taxonomy.csv"
 
+# Course catalog published for the site's per-skill course links.
+courses_csv = "taxonomy/courses.csv"
+
 # Weekly source set. kaggle_linkedin is the one-off historical bootstrap —
 # run it explicitly: python -m pipeline.run_pipeline --sources kaggle_linkedin
 sources = ["remotive", "arbeitnow", "adzuna"]

@@ -35,7 +35,9 @@ Two pipeline modules produce the datasets; a static page presents them.
    stamped with a `snapshot_date` so weekly runs build a time series.
 3. **site** — `publish.py` turns the latest run into small JSON files, and
    the static page in [docs/](docs/) searches and renders them entirely in
-   the browser — no backend.
+   the browser — no backend. Each ranked skill links curated courses, and
+   a skill-gap checker marks what you already have (alias-aware: typing
+   `js` counts as JavaScript) and tells you what's missing for the role.
 
 ## Quickstart
 
@@ -89,6 +91,4 @@ is what skill extraction reads.
 
 ## Roadmap
 
-- Skill-gap view: enter the skills you have, see what a target role misses
-- Course links per skill (from `taxonomy/courses.csv`)
 - Demand trends once weekly snapshots accumulate

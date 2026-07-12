@@ -61,6 +61,7 @@ class Settings:
         self.raw_dir = self._path(os.getenv("RAW_DIR") or data.get("raw_dir", "data/raw"))
         self.processed_dir = self._path(data.get("processed_dir", "data/processed"))
         self.taxonomy_csv = self._path(data.get("taxonomy_csv", "taxonomy/skill_taxonomy.csv"))
+        self.courses_csv = self._path(data.get("courses_csv", "taxonomy/courses.csv"))
 
         self.min_jobs_per_title = int(
             os.getenv("MIN_JOBS_PER_TITLE")

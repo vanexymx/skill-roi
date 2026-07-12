@@ -27,6 +27,24 @@ def _norm(alias: str) -> str:
     return re.sub(r"[\s\-]+", " ", alias)
 
 
+def load_taxonomy_csv(path):
+    """Taxonomy CSV -> (alias -> skill name, skill name -> category).
+    Aliases are lowercased; every skill's lowercased name aliases itself."""
+    alias_to_skill, categories = {}, {}
+    with open(path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            name = row["skill_name"].strip()
+            categories[name] = row.get("category", "").strip()
+            aliases = {name.lower()}
+            aliases.update(
+                a.strip().lower()
+                for a in (row.get("aliases") or "").split("|") if a.strip()
+            )
+            for alias in aliases:
+                alias_to_skill[alias] = name
+    return alias_to_skill, categories
+
+
 class SkillExtractor:
     """Matches taxonomy aliases in job text; DB and file modes."""
 
@@ -44,20 +62,9 @@ class SkillExtractor:
 
     @classmethod
     def from_csv(cls, path):
-        """Aliases from the seed taxonomy CSV (skill_name, category,
-        aliases pipe-separated); values are skill names. No database."""
-        alias_to_skill, categories = {}, {}
-        with open(path, newline="", encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                name = row["skill_name"].strip()
-                categories[name] = row.get("category", "").strip()
-                aliases = {name.lower()}
-                aliases.update(
-                    a.strip().lower()
-                    for a in (row.get("aliases") or "").split("|") if a.strip()
-                )
-                for alias in aliases:
-                    alias_to_skill[alias] = name
+        """Aliases from the taxonomy CSV (skill_name, category, aliases
+        pipe-separated); values are skill names. No database."""
+        alias_to_skill, categories = load_taxonomy_csv(path)
         return cls(alias_to_skill, categories=categories)
 
     @staticmethod

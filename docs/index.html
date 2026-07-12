@@ -24,6 +24,15 @@
       <h2 id="role-title"></h2>
       <p id="role-stats" class="muted"></p>
     </div>
+    <section class="gap">
+      <button id="gap-toggle" class="link-button" type="button">Check your skill gap ▾</button>
+      <div id="gap-panel" hidden>
+        <input id="my-skills" type="text" autocomplete="off" spellcheck="false"
+               placeholder="skills you have, comma-separated — e.g. python, sql, react"
+               aria-label="Your skills, comma-separated">
+        <p id="gap-summary" class="muted"></p>
+      </div>
+    </section>
     <ol id="skill-list" class="skill-list"></ol>
   </main>
 
